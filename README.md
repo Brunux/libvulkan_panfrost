@@ -135,3 +135,6 @@ To rebuild the driver and `.deb` package from upstream Mesa (`5a07217f034b3e50d8
 * [`scripts/build-panvk-v9.sh`](scripts/build-panvk-v9.sh) — Automated build and `.deb` packaging script.
 * [`scripts/setup-aoe2-steam.sh`](scripts/setup-aoe2-steam.sh) — Automated Steam DepotDownloader + Box64 + Wine 9.22 WoW64 + DXVK setup script for Age of Empires II (2013 HD & 2019 DE).
 * [`docs/ARCHITECTURE_AND_OPTIMIZATIONS.md`](docs/ARCHITECTURE_AND_OPTIMIZATIONS.md) — Deep-dive engineering documentation.
+
+## 7. TODO:
+* Add support for Common WSI (Window System Integration) Layer, to unlock DXVK (DirectX 9 to Vulkan) for Wayland/Sway.
